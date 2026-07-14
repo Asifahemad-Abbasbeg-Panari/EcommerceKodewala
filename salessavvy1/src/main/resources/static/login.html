@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — Sales Savvy</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0a0b'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='60' font-weight='800' fill='%23fff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="page-loader"><div class="loader-ring"></div></div>
+
+  <div class="auth-wrap">
+    <!-- Visual side -->
+    <aside class="auth-visual">
+      <div class="grid-pattern"></div>
+      <div class="brand-row">
+        <a class="brand" href="index.html"><span class="brand-mark">S</span> Sales<span> Savvy</span></a>
+      </div>
+      <div class="auth-visual-content">
+        <h2>Welcome back to premium.</h2>
+        <p>Sign in to access your curated wishlist, track orders in real time, and check out in seconds.</p>
+      </div>
+    </aside>
+
+    <!-- Form side -->
+    <main class="auth-form-side">
+      <div class="auth-card">
+        <a class="back-link" href="index.html"><i data-lucide="arrow-left" style="width:16px;height:16px"></i> Back to home</a>
+        <h1>Sign in</h1>
+        <p class="sub">Enter your credentials to continue.</p>
+
+        <div id="login-error" class="hidden" style="padding:12px 16px;border-radius:12px;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.3);color:var(--error);font-size:var(--fs-sm);margin-bottom:16px"></div>
+
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="pw-field">
+              <input type="password" id="password" placeholder="••••••••" autocomplete="current-password" required>
+              <button type="button" class="pw-toggle" id="pw-toggle" aria-label="Toggle password"><i data-lucide="eye"></i></button>
+            </div>
+          </div>
+          <div class="flex justify-between items-center" style="margin-bottom:20px">
+            <label class="flex items-center gap-2" style="font-size:var(--fs-sm);color:var(--text-secondary)">
+              <input type="checkbox" id="remember" style="accent-color:var(--text)"> Remember me
+            </label>
+            <a href="#" style="font-size:var(--fs-sm);color:var(--text-secondary)">Forgot password?</a>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg" id="login-submit">Sign in</button>
+        </form>
+
+        <div class="auth-divider">or continue with</div>
+        <div class="flex gap-3">
+          <button class="btn btn-ghost btn-block"><i data-lucide="chrome" style="width:16px;height:16px"></i> Google</button>
+          <button class="btn btn-ghost btn-block"><i data-lucide="apple" style="width:16px;height:16px"></i> Apple</button>
+        </div>
+
+        <p class="auth-foot">Don't have an account? <a href="signup.html">Create one</a></p>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

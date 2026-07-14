@@ -1,0 +1,29 @@
+/* ===== Signup — extends login.css via style.css + login.css ===== */
+/* Signup reuses .auth-wrap / .auth-card from login.css.
+   This file adds signup-specific layout only. */
+.signup-steps {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+.signup-step {
+  flex: 1;
+  height: 4px;
+  border-radius: 99px;
+  background: var(--border);
+  transition: background 0.4s var(--ease);
+}
+.signup-step.active { background: var(--text); }
+
+.name-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); }
+@media (max-width: 480px) { .name-row { grid-template-columns: 1fr; } }
+
+.terms-row {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+.terms-row input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--text); flex-shrink: 0; }
+.terms-row a { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }

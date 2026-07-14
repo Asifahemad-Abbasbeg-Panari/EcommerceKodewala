@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sales Savvy — The premium marketplace for those who demand excellence. Curated products, effortless checkout, luxury delivered.">
+  <title>Sales Savvy — Premium Marketplace</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0a0b'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='60' font-weight='800' fill='%23fff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body id="top">
+  <div class="page-loader"><div class="loader-ring"></div></div>
+  <div id="nav-mount"></div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-orb"></div>
+    <div class="container hero-content">
+      <span class="eyebrow reveal"><i data-lucide="sparkles" style="width:14px;height:14px"></i> Premium Marketplace</span>
+      <h1 class="reveal">Shop with <span class="light">savour.</span><br>Live with <span class="light">style.</span></h1>
+      <p class="reveal">A curated collection of premium products, engineered for those who appreciate precision. Discover electronics, fashion, and lifestyle — all in one refined destination.</p>
+      <div class="hero-cta reveal">
+        <a href="home.html" class="btn btn-primary btn-lg"><i data-lucide="arrow-right" style="width:18px;height:18px"></i> Explore Collection</a>
+        <a href="products.html" class="btn btn-outline btn-lg">Browse All</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="hero-stat"><div class="num">10K+</div><div class="label">Products</div></div>
+        <div class="hero-stat"><div class="num">98%</div><div class="label">Satisfaction</div></div>
+        <div class="hero-stat"><div class="num">24/7</div><div class="label">Support</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Free Shipping Over ₹5,000</span><span>·</span>
+      <span>7-Day Returns</span><span>·</span>
+      <span>Secure Checkout</span><span>·</span>
+      <span>Premium Quality</span><span>·</span>
+      <span>24/7 Support</span><span>·</span>
+      <span>Free Shipping Over ₹5,000</span><span>·</span>
+      <span>7-Day Returns</span><span>·</span>
+      <span>Secure Checkout</span><span>·</span>
+      <span>Premium Quality</span><span>·</span>
+      <span>24/7 Support</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Why Sales Savvy</span>
+          <h2 class="section-title">Crafted for the discerning</h2>
+        </div>
+      </div>
+      <div class="grid grid-3">
+        <div class="feature-card reveal">
+          <div class="icon-wrap"><i data-lucide="truck" style="width:22px;height:22px"></i></div>
+          <h3>Fast & Free Delivery</h3>
+          <p>Complimentary express shipping on every order above ₹5,000, delivered to your door in 2–4 days.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="icon-wrap"><i data-lucide="shield-check" style="width:22px;height:22px"></i></div>
+          <h3>Secure Payments</h3>
+          <p>Bank-grade encryption and trusted payment gateways keep every transaction private and protected.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="icon-wrap"><i data-lucide="refresh-cw" style="width:22px;height:22px"></i></div>
+          <h3>Easy 7-Day Returns</h3>
+          <p>Not quite right? Return any item within 7 days for a full refund — no questions, no hassle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Browse</span>
+          <h2 class="section-title">Shop by category</h2>
+          <p class="section-subtitle">Explore our most sought-after collections.</p>
+        </div>
+        <a href="products.html" class="btn btn-ghost">View all <i data-lucide="arrow-right" style="width:16px;height:16px"></i></a>
+      </div>
+      <div class="grid grid-3" id="cat-grid"></div>
+    </div>
+  </section>
+
+  <!-- Featured products -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Featured</span>
+          <h2 class="section-title">Curated for you</h2>
+        </div>
+        <a href="products.html" class="btn btn-ghost">See all <i data-lucide="arrow-right" style="width:16px;height:16px"></i></a>
+      </div>
+      <div class="grid grid-4" id="featured-grid"></div>
+    </div>
+  </section>
+
+  <!-- Showcase -->
+  <section class="section">
+    <div class="container">
+      <div class="showcase">
+        <div class="showcase-media reveal">
+          <img src="https://images.pexels.com/photos/3394650/pexels-photo-3394650.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Premium audio">
+        </div>
+        <div class="showcase-text reveal">
+          <span class="eyebrow">The Experience</span>
+          <h2>Engineered to feel effortless</h2>
+          <p>From discovery to delivery, every touchpoint is designed with intention. Smooth interactions, considered typography, and a checkout so fluid you'll forget it happened.</p>
+          <ul class="showcase-list">
+            <li><span class="check"><i data-lucide="check" style="width:14px;height:14px"></i></span> Lightning-fast search and filtering across thousands of products</li>
+            <li><span class="check"><i data-lucide="check" style="width:14px;height:14px"></i></span> One-tap wishlist and cart that sync across your devices</li>
+            <li><span class="check"><i data-lucide="check" style="width:14px;height:14px"></i></span> Real-time order tracking from warehouse to doorstep</li>
+          </ul>
+          <a href="signup.html" class="btn btn-primary mt-6">Create your account <i data-lucide="arrow-right" style="width:16px;height:16px"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- New arrivals -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Just In</span>
+          <h2 class="section-title">New arrivals</h2>
+        </div>
+      </div>
+      <div class="grid grid-4" id="new-grid"></div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <span class="eyebrow" style="justify-content:center">Join the club</span>
+        <h2>Become a Sales Savvy member</h2>
+        <p>Unlock early access to drops, members-only pricing, and a wishlist that travels with you.</p>
+        <a href="signup.html" class="btn btn-primary btn-lg">Get started — it's free</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    // Landing: inject navbar in landing mode + footer, then load dynamic content
+    App.init({ landing: true });
+    App.initReveal();
+    lucide.createIcons();
+  </script>
+  <script src="js/home.js"></script>
+</body>
+</html>

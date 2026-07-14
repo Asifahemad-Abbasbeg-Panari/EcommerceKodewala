@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Sales Savvy</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0a0b'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='60' font-weight='800' fill='%23fff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="page-loader"><div class="loader-ring"></div></div>
+  <div id="nav-mount"></div>
+
+  <!-- Hero -->
+  <section class="hero" style="min-height:auto;padding-top:calc(var(--header-h) + var(--space-7));padding-bottom:var(--space-7)">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="container hero-content text-center" style="margin-inline:auto">
+      <span class="eyebrow reveal" style="justify-content:center"><i data-lucide="sparkles" style="width:14px;height:14px"></i> Our Story</span>
+      <h1 class="reveal" style="font-size:clamp(2.4rem,6vw,4rem)">Built for those who <span class="light">expect more.</span></h1>
+      <p class="reveal" style="margin-inline:auto">Sales Savvy was founded on a single belief: that online shopping should feel as refined as the products it carries. We obsess over every pixel, every interaction, and every package that leaves our warehouse.</p>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><span class="eyebrow">What we stand for</span><h2 class="section-title">Our values</h2></div></div>
+      <div class="grid grid-3">
+        <div class="feature-card reveal">
+          <div class="icon-wrap"><i data-lucide="gem" style="width:22px;height:22px"></i></div>
+          <h3>Quality, uncompromised</h3>
+          <p>Every product is vetted by our team. If it wouldn't make our own homes better, it doesn't make the cut.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="icon-wrap"><i data-lucide="zap" style="width:22px;height:22px"></i></div>
+          <h3>Effortless by design</h3>
+          <p>From search to checkout, we strip away friction so you can focus on what matters — the products you love.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="icon-wrap"><i data-lucide="leaf" style="width:22px;height:22px"></i></div>
+          <h3>Responsible commerce</h3>
+          <p>Carbon-neutral shipping, recyclable packaging, and partners who treat their people right.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats band -->
+  <section class="section-sm">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div class="grid grid-4" style="gap:16px">
+          <div><div class="hero-stat"><div class="num">2019</div><div class="label">Founded</div></div></div>
+          <div><div class="hero-stat"><div class="num">10K+</div><div class="label">Products</div></div></div>
+          <div><div class="hero-stat"><div class="num">240K</div><div class="label">Customers</div></div></div>
+          <div><div class="hero-stat"><div class="num">12</div><div class="label">Countries</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase -->
+  <section class="section">
+    <div class="container">
+      <div class="showcase">
+        <div class="showcase-media reveal">
+          <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Our team">
+        </div>
+        <div class="showcase-text reveal">
+          <span class="eyebrow">The team</span>
+          <h2>A small team with big standards</h2>
+          <p>We're designers, engineers, and curators who believe the details make the difference. We ship fast, listen closely, and never settle for "good enough."</p>
+          <a href="contact.html" class="btn btn-primary mt-6">Get in touch <i data-lucide="arrow-right" style="width:16px;height:16px"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script>App.init({ page: "about.html" });</script>
+</body>
+</html>
